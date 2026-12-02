@@ -47,7 +47,7 @@ export class ApiStack extends cdk.Stack {
       externalModules: ['@aws-sdk/*'],
       // jsonwebtoken, jwks-rsa はバンドルに含める
       nodeModules: ['jsonwebtoken', 'jwks-rsa'],
-      target: 'node22',
+      target: 'node24',
     };
 
     // ── run-task Lambda ───────────────────────────────────────
@@ -55,7 +55,7 @@ export class ApiStack extends cdk.Stack {
       functionName: 'sast-channel-run-task',
       entry: path.join(__dirname, '../lambda/run-task/index.ts'),
       handler: 'handler',
-      runtime: lambda.Runtime.NODEJS_22_X,
+      runtime: lambda.Runtime.NODEJS_24_X,
       timeout: cdk.Duration.seconds(30),
       memorySize: 256,
       bundling,
@@ -107,7 +107,7 @@ export class ApiStack extends cdk.Stack {
       functionName: 'sast-channel-get-logs',
       entry: path.join(__dirname, '../lambda/get-logs/index.ts'),
       handler: 'handler',
-      runtime: lambda.Runtime.NODEJS_22_X,
+      runtime: lambda.Runtime.NODEJS_24_X,
       timeout: cdk.Duration.seconds(30),
       memorySize: 256,
       bundling,
