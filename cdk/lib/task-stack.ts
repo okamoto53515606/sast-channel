@@ -103,7 +103,7 @@ export class TaskStack extends cdk.Stack {
         OPENAI_API_KEY:  process.env.OPENAI_API_KEY  || '',
         GEMINI_API_KEY:  process.env.GEMINI_API_KEY  || '',
         BRAVE_API_KEY:   process.env.BRAVE_API_KEY   || '',
-        CLAUDE_MODEL_ID: process.env.CLAUDE_MODEL_ID || 'claude-sonnet-5-5',
+        CLAUDE_MODEL_ID: process.env.CLAUDE_MODEL_ID || 'claude-sonnet-5-6',
         OPEN_AI_MODEL_ID: process.env.OPEN_AI_MODEL_ID || 'gpt-6.1-terra',
         GEMINI_MODEL_ID: process.env.GEMINI_MODEL_ID || 'gemini-3.8-flash',
         // ── 節約モード（DeepSeek V4 Pro） ──

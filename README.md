@@ -53,8 +53,8 @@ BRAVE_API_KEY="..."
 AWS_PROFILE="..."
 AWS_REGION="us-east-1"
 GEMINI_MODEL_ID="gemini-3.8-flash"
-OPEN_AI_MODEL_ID="gpt-5.6-terra"
-CLAUDE_MODEL_ID="claude-sonnet-5"
+OPEN_AI_MODEL_ID="gpt-6.1-terra"
+CLAUDE_MODEL_ID="claude-sonnet-5-6"
 COGNITO_USER_EMAIL="ログイン用のメールアドレス"
 ```
 

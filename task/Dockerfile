@@ -16,9 +16,10 @@ WORKDIR /app
 # 確認プロンプトなしに動作するよう BYPASS_TOOL_CONSENT を設定する
 ENV BYPASS_TOOL_CONSENT=true
 
-# Python 依存ライブラリをインストール
+# Python 依存ライブラリをインストール（pip 自体も最新パッチへ更新）
 COPY requirements.txt .
-RUN pip install --no-cache-dir -r requirements.txt
+RUN pip install --no-cache-dir --upgrade pip \
+    && pip install --no-cache-dir -r requirements.txt
 
 # アプリケーションコードをコピー
 COPY main.py .
